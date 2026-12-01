@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "sunflowermod",
+  "version": "${version}",
+  "name": "Sunflower Plains",
+  "description": "In Plains und Sunflower Plains steht auf jedem Grasblock eine Sonnenblume.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.sunflowermod.SunflowerMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
